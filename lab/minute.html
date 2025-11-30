@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Formatting</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        $(document).ready(function() {
+            $('#timeInput').on('input', function() {
+                var value = $(this).val();
+                // Ensure only digits are in the input
+                value = value.replace(/\D/g, '');
+
+                if (value.length > 2) {
+                    value = value.slice(0, 2); // Limit input to 2 digits
+                }
+
+                // Update the input value with :00 appended
+                if (value) {
+                    $(this).val(value + ':00');
+                } else {
+                    $(this).val('');
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <input type="text" id="timeInput" placeholder="Enter hour">
+</body>
+</html>

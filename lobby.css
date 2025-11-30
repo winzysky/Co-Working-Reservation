@@ -1,0 +1,114 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.font-eng {
+    font-family: "Kanit";
+}
+
+.test {
+    color: red !important;
+    font-size: 8vw;
+}
+
+.slideshow {
+    position: relative;
+    max-width: 430px;
+    max-height: 200px;
+    margin: 0 auto;
+}
+
+.slideshow .slick-arrow {
+    z-index: 10px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    outline: none;
+    border-radius: 50%;
+}
+    
+
+.slideshow .slick-prev {
+    position: absolute;
+    top: 80px;
+    left: 20px;
+    z-index: 10;
+}
+
+.slideshow .slick-next {
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    z-index: 10;
+}
+
+.slideshow .slick-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    position: absolute;
+    bottom: 10px;
+}
+
+.slideshow .slick-dots li {
+    list-style: none;
+    margin: 0 2px;
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.slideshow .slick-active {
+    background-color: orange !important;
+}
+
+.items {
+    background-color: saddlebrown;
+    max-width: 1000px;
+    max-height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.items img {
+    width: 430px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px rgba(0, 0, 10, 0.2);
+}
+
+.nav-item {
+    transition: transform 0.3s ease;
+}
+
+.nav-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 10px 20px rgba(0, 0, 10, 0.1);
+}
+
+
+.kuy{
+    background-color: aliceblue;
+}
+
+.checkbox:hover {
+    background-color: black !important;
+    color: orange !important;
+}
+
